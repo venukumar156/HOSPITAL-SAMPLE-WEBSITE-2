@@ -1,0 +1,15 @@
+{
+  "name": "curacare-clinic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "CuraCare Clinic - a modern multi-speciality clinic website",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
